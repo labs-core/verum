@@ -34,5 +34,6 @@ jobs:
         run: cmake --build build --target release_x86_64
       - name: Build and run KAT tests
         run: |
-          cmake --build build --target test_runner
-          ./build/test_runner
+          cmake --build build --target test_runner_ad_direct_unrolled test_runner_fips_ad_direct_unrolled
+          ./build/test_runner_ad_direct_unrolled
+          ./build/test_runner_fips_ad_direct_unrolled
