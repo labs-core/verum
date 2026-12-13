@@ -1,0 +1,38 @@
+# Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build library, x86_64 release matrix, and KAT tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang lld llvm cmake ninja-build python3
+      - name: Configure
+        run: cmake -B build -G Ninja
+      - name: Build freestanding library
+        run: cmake --build build --target verum
+      - name: Build x86_64 release matrix
+        run: cmake --build build --target release_x86_64
+      - name: Build and run KAT tests
+        run: |
+          cmake --build build --target test_runner
+          ./build/test_runner

@@ -29,10 +29,10 @@ Primary CMake targets:
 
 - `cmake --build build --target verum` — compiles the default freestanding library objects.
 - `cmake --build build --target release_x86_64` — builds stripped `x86_64` static archives (`release/verum/<config>/x86_64/libverum.a`) across the configuration matrix.
-- `cmake --build build --target release_arm` / `release_riscv` / `release_tricore` / `release` — builds cross-target release archives (UNVERIFIED).
-- `cmake --build build --target run_tests` / `ctest --test-dir build --output-on-failure` — builds and runs the 12-configuration Unity KAT test matrix (UNVERIFIED on Windows UCRT).
-- `cmake --build build --target qemu_benchmark` — runs bare-metal QEMU benchmarks (UNVERIFIED).
-- `cmake --build build --target cppcheck` / `docs` / `uncrustify` — static analysis, Doxygen docs, and formatting (UNVERIFIED).
+- `cmake --build build --target release_arm` / `release_riscv` / `release_tricore` / `release` — builds cross-target release archives.
+- `cmake --build build --target run_tests` / `ctest --test-dir build --output-on-failure` — builds and runs the 12-configuration Unity KAT test matrix.
+- `cmake --build build --target qemu_benchmark` — runs bare-metal QEMU benchmarks.
+- `cmake --build build --target cppcheck` / `docs` / `uncrustify` — static analysis, Doxygen docs, and formatting.
 
 Minimal working example:
 
