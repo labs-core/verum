@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """
 Bare-metal QEMU benchmark & evaluation driver for ARM, RISC-V, and TriCore.
 Measures transitive code size, static and dynamic stack footprint, cycle/instruction scaling

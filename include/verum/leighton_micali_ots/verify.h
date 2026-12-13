@@ -17,13 +17,13 @@
  * @see       https://www.rfc-editor.org/rfc/rfc9858
  * @see       https://doi.org/10.6028/NIST.SP.800-208
  *
- * @copyright  (C) Core Labs
+ * @copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
  *             All rights reserved.
  *
  * @author     Manoel Serafim
  * @email      manoel.serafim@proton.me
  * @github     https://github.com/manoel-serafim
- * SPDX-License-Identifier: GPL-3.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 #ifndef VERUM_LEIGHTON_MICALI_OTS_VERIFY_H_
 #define VERUM_LEIGHTON_MICALI_OTS_VERIFY_H_

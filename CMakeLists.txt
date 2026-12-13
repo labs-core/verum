@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+# SPDX-License-Identifier: AGPL-3.0-or-later
 cmake_minimum_required(VERSION 3.25)
 
 set(CMAKE_C_COMPILER clang)

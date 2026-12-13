@@ -9,13 +9,13 @@
  * @see       https://doi.org/10.6028/NIST.SP.800-232
  * @see       H. S. Warren Jr., Hacker's Delight, 2nd ed., Section 7-2 (2012).
  *
- * @copyright (C) Core Labs
+ * @copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
  *            All rights reserved.
  *
  * @author    Manoel Serafim
  * @email     manoel.serafim@proton.me
  * @github    https://github.com/manoel-serafim
- * SPDX-License-Identifier: GPL-3.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 #include "ascon.h"

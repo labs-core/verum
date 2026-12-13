@@ -1,3 +1,7 @@
+/*
+ * Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
 #ifndef TEST_ASCON_AEAD_H_
 #define TEST_ASCON_AEAD_H_
 

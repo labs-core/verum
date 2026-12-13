@@ -5,13 +5,13 @@
  *            XOF128, and CXOF128 with cycle/instruction counts and stack watermarking
  *            across 32B, 512B, and 1024B payloads.
  *
- * @copyright (C) Core Labs
+ * @copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
  *            All rights reserved.
  *
  * @author    Manoel Serafim
  * @email     manoel.serafim@proton.me
  * @github    https://github.com/manoel-serafim
- * SPDX-License-Identifier: GPL-3.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 #include "bench_ascon.h"

@@ -3,13 +3,13 @@
  * @brief     FIPS 140-3 Power-On Self-Tests (POST) test suite.
  * @details   Validates Ascon AEAD128, Hash256, XOF128, and CXOF128 self-tests.
  *
- * @copyright (C) Core Labs
+ * @copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
  *            All rights reserved.
  *
  * @author    Manoel Serafim
  * @email     manoel.serafim@proton.me
  * @github    https://github.com/manoel-serafim
- * SPDX-License-Identifier: GPL-3.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 #include "unity.h"

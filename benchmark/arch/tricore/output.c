@@ -12,13 +12,13 @@
  *                                             UART) and are always mirrored into the RAM log
  *                                             verum_bench_log[], which can be read from the debugger.
  *
- * @copyright (C) Core Labs
+ * @copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
  *            All rights reserved.
  *
  * @author    Manoel Serafim
  * @email     manoel.serafim@proton.me
  * @github    https://github.com/manoel-serafim
- * SPDX-License-Identifier: GPL-3.0
+ * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
 #include "harness/semihost.h"
