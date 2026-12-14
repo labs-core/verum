@@ -1,5 +1,9 @@
 # VERUM
 
+[![CI](https://github.com/labs-core/verum/actions/workflows/ci.yml/badge.svg)](https://github.com/labs-core/verum/actions/workflows/ci.yml)
+![Standard](https://img.shields.io/badge/C-C11%20freestanding-blue)
+![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-green)
+
 Configurable freestanding C11 cryptographic primitives suite for mission-critical and safety-critical software.
 
 ## Purpose
